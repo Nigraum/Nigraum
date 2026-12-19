@@ -1,29 +1,31 @@
+<img src="./assets/name.svg" width="284" height="61" alt="Yan Negrão · @Nigraum">
+
+**EN** · I'm moving from infrastructure into software development. I'm focusing on C as I prepare for the 42 São Paulo Piscine, scheduled for **January 11, 2027**.
+
+**PT-BR** · Estou migrando de infraestrutura para desenvolvimento de software. Meu foco é C enquanto me preparo para a Piscine da 42 São Paulo, prevista para **11 de janeiro de 2027**.
+
 <p>
-  <a href="https://www.linkedin.com/in/yancorintima/"><img align="center" width="15" src="./assets/linkedin.svg" alt="LinkedIn"> <samp>LinkedIn</samp></a> &nbsp;
-  <a href="mailto:yan.corintima@hotmail.com"><img align="center" width="15" src="./assets/email.svg" alt="E-mail"> <samp>E-mail</samp></a> &nbsp;
-  <a href="https://www.youtube.com/watch?v=wiikKDz9dMQ&amp;t=1s"><img align="center" width="15" src="./assets/youtube.svg" alt="YouTube"> <samp>YouTube</samp></a>
+  <a href="https://www.linkedin.com/in/yancorintima/"><img align="center" width="15" src="./assets/linkedin.svg" alt=""> LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:yan.corintima@hotmail.com"><img align="center" width="15" src="./assets/email.svg" alt=""> E-mail</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/watch?v=wiikKDz9dMQ&amp;t=1s"><img align="center" width="15" src="./assets/youtube.svg" alt=""> YouTube</a>
 </p>
 
-<img src="./assets/profile.svg" width="100%" height="288" alt="Yan Negrão · Da infraestrutura ao desenvolvimento de software. Estudando C para a Piscine da 42 São Paulo em 11 de janeiro de 2027.">
+### Stack
+
+<sub>Studying / Em estudo</sub><br>
+<img width="162" src="https://skillicons.dev/icons?i=c,cpp,cs,swift,java,python" alt="C, C++, C#, Swift, Java, Python">
+
+<sub>Infrastructure and tools / Infraestrutura e ferramentas</sub><br>
+<img width="190" src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,linux,git,neovim" alt="Docker, Kubernetes, AWS, Azure, Linux, Git, Neovim">
+
+### Projects / Projetos
+
+[beecrowd](https://github.com/Nigraum/beecrowd-challenges) · [image-gallery](https://github.com/Nigraum/image-gallery) · [dotfiles](https://github.com/Nigraum/Dotfiles)
 
 <details>
-<summary><samp>Projetos e tecnologias</samp></summary>
+<summary>GitHub activity / Atividade no GitHub</summary>
 
-<samp>❯ linguagens em estudo</samp><br>
-<img width="186" src="https://skillicons.dev/icons?i=c,cpp,cs,swift,java,python" alt="C, C++, C#, Swift, Java e Python">
-
-<samp>❯ infraestrutura e ferramentas</samp><br>
-<img width="218" src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,linux,git,neovim" alt="Docker, Kubernetes, AWS, Azure, Linux, Git e Neovim">
-
-<samp>❯ ls ~/projetos</samp><br>
-<samp><a href="https://github.com/Nigraum/beecrowd-challenges">beecrowd</a> · <a href="https://github.com/Nigraum/image-gallery">image-gallery</a> · <a href="https://github.com/Nigraum/Dotfiles">dotfiles</a></samp>
-
-</details>
-
-<details>
-<summary><samp>Estatísticas</samp></summary>
-
-  <img width="385" src="https://github-readme-stats.vercel.app/api?username=Nigraum&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=090e19&amp;title_color=68ffda&amp;icon_color=ff4299&amp;text_color=f4f3ff&amp;locale=pt-br&amp;disable_animations=true" alt="Estatísticas do GitHub de Yan">
-  <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nigraum&amp;layout=compact&amp;hide_border=true&amp;bg_color=090e19&amp;title_color=68ffda&amp;text_color=f4f3ff&amp;locale=pt-br&amp;disable_animations=true" alt="Linguagens mais usadas nos repositórios">
+<img width="320" src="https://github-readme-stats.vercel.app/api?username=Nigraum&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide_border=true&amp;theme=transparent&amp;disable_animations=true" alt="GitHub statistics / Estatísticas do GitHub">
+<img width="245" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nigraum&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;disable_animations=true" alt="Top languages / Linguagens mais usadas">
 
 </details>

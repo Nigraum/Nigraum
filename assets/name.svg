@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="61" viewBox="0 0 284 61" role="img" aria-labelledby="title">
+  <title id="title">Yan Negrão · @Nigraum</title>
+  <style>
+    svg { --text: #1f2328; --muted: #59636e; --accent: #11765a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --text: #f0f6fc; --muted: #9198a1; --accent: #64d8ad; }
+    }
+    text { font-family: ui-monospace, Menlo, Consolas, monospace; }
+    .cursor { animation: blink 1.2s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; }
+    }
+  </style>
+  <text x="0" y="15" fill="var(--muted)" font-size="12">nigraum@github <tspan fill="var(--accent)">~</tspan> $ whoami</text>
+  <text x="0" y="48" fill="var(--text)" font-size="27" font-weight="600" textLength="164" lengthAdjust="spacingAndGlyphs">Yan Negrão</text>
+  <rect class="cursor" x="172" y="28" width="9" height="23" rx="1" fill="var(--accent)"/>
+</svg>
