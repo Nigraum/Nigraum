@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="38" viewBox="0 0 136 38">
+<path d="M9 1H135V29L127 37H1V9Z" stroke="#00f5c2" fill="#080e19"/>
+<g fill="#00f5c2" transform="translate(14 9)"><rect y="3" width="20" height="14" rx="2"/><path d="M1 5l9 7 9-7" stroke="#080e19" stroke-width="2" fill="none"/></g>
+<text x="81" y="24" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" text-anchor="middle" fill="#00f5c2">E-MAIL</text>
+</svg>

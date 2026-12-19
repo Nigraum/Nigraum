@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="38" viewBox="0 0 136 38">
+<path d="M9 1H135V29L127 37H1V9Z" stroke="#ff4299" fill="#080e19"/>
+<g fill="#ff4299" transform="translate(14 9)"><rect y="3" width="21" height="15" rx="4"/><path fill="#080e19" d="M8 6v9l7-4.5z"/></g>
+<text x="81" y="24" font-family="monospace" font-weight="bold" font-size="14" letter-spacing="1" text-anchor="middle" fill="#ff4299">YOUTUBE</text>
+</svg>
