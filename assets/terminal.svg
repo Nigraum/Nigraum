@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title">
+  <title id="title">Yan Negrão • @Nigraum</title>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#214238"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="250" rx="14" fill="#080f10"/>
+  <path d="M0 44H960" stroke="#233735"/>
+  <g fill="#5bffac">
+    <circle cx="24" cy="22" r="5"/><circle cx="42" cy="22" r="5"/><circle cx="60" cy="22" r="5"/>
+  </g>
+  <g font-family="Menlo,Consolas,monospace">
+    <text x="480" y="27" font-size="15" fill="#9bb8ae" text-anchor="middle">nigraum@github  ~</text>
+    <text x="40" y="97" font-size="22" fill="#d6ebe1"><tspan fill="#5bffac">$</tspan> whoami</text>
+    <text x="36" y="181" font-size="68" font-weight="bold" fill="#5bffac">Yan Negrão</text>
+  </g>
+  <path d="M460 185h37" stroke="#5bffac" stroke-width="7"/>
+  <rect x="600" y="60" width="344" height="176" fill="url(#dots)"/>
+  <g fill="none" stroke="#5bffac" stroke-width="3" stroke-linejoin="round">
+    <path d="M770 74l66 37v74l-66 37-66-37v-74zM704 111l66 37 66-37M770 148v74"/>
+    <path d="M770 74v74l-66 37m66-37 66 37" opacity=".35" stroke-dasharray="5 5"/>
+    <path d="M737 93l66 37v74m-66 0v-74l66-37" opacity=".65"/>
+  </g>
+</svg>
