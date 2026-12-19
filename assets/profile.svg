@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="288">
+<title>Yan Negrão — @Nigraum</title>
+<style>
+svg { color:#006f69; --tile:#edf2f3; --ink:#152529; --dim:#50656a; --light:#00a690 }
+@media (prefers-color-scheme:dark) {
+  svg { color:#54ebc9; --tile:#18242b; --ink:#e6edf3; --dim:#97a7b6; --light:#41e7c1 }
+}
+text {font-family:Menlo,Consolas,monospace;font-size:12px;fill:var(--dim)}
+.name {font-size:15px;fill:currentColor;font-weight:bold}
+.bio {font:500 19px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.45px;fill:var(--ink)}
+#mobile {display:none}
+.grid {transform:translateY(144px)}
+@media(max-width:680px) {
+  #wide {display:none}
+  #mobile {display:inline}
+  .bio {font-size:15.5px}
+  .grid {transform:translateY(154px) scale(.42,.52)}
+  .date {transform:translateY(-42px)}
+}
+@media(max-width:300px) {
+  .bio {font-size:14px}
+  .grid {transform:translateY(154px) scale(.36,.52)}
+}
+@keyframes glide {
+  0%, 17% {transform:translateX(0)}
+  100% {transform:translateX(-768px)}
+}
+#track {animation:glide 38s linear infinite}
+@media(prefers-reduced-motion:reduce) {#track {animation:none}}
+</style>
+<defs>
+  <pattern id="tiles" width="16" height="16" patternUnits="userSpaceOnUse">
+    <rect width="13" height="13" rx="2" fill="var(--tile)"/>
+  </pattern>
+  <g id="word" fill="var(--light)">
+    <path opacity="1" d="M0 0h13v13h-13ZM16 16h13v13h-13ZM64 16h13v13h-13ZM0 32h13v13h-13ZM64 32h13v13h-13ZM0 48h13v13h-13ZM64 80h13v13h-13ZM0 96h13v13h-13ZM64 96h13v13h-13ZM112 0h13v13h-13ZM128 0h13v13h-13ZM160 0h13v13h-13ZM128 16h13v13h-13ZM128 32h13v13h-13ZM128 48h13v13h-13ZM96 96h13v13h-13ZM112 96h13v13h-13ZM160 96h13v13h-13ZM224 0h13v13h-13ZM240 0h13v13h-13ZM192 32h13v13h-13ZM192 48h13v13h-13ZM224 48h13v13h-13ZM240 48h13v13h-13ZM192 80h13v13h-13ZM208 96h13v13h-13ZM224 96h13v13h-13ZM304 0h13v13h-13ZM336 0h13v13h-13ZM288 16h13v13h-13ZM352 16h13v13h-13ZM288 32h13v13h-13ZM352 32h13v13h-13ZM304 48h13v13h-13ZM320 48h13v13h-13ZM336 48h13v13h-13ZM288 80h13v13h-13ZM288 96h13v13h-13ZM416 0h13v13h-13ZM384 16h13v13h-13ZM448 32h13v13h-13ZM416 48h13v13h-13ZM432 48h13v13h-13ZM448 48h13v13h-13ZM384 80h13v13h-13ZM384 96h13v13h-13ZM448 96h13v13h-13ZM544 16h13v13h-13ZM544 48h13v13h-13ZM544 80h13v13h-13ZM496 96h13v13h-13ZM512 96h13v13h-13ZM576 0h13v13h-13ZM640 0h13v13h-13ZM576 16h13v13h-13ZM624 16h13v13h-13ZM576 32h13v13h-13ZM640 32h13v13h-13ZM576 48h13v13h-13ZM640 48h13v13h-13ZM640 80h13v13h-13Z"/>
+<path opacity="0.77" d="M64 0h13v13h-13ZM0 16h13v13h-13ZM48 48h13v13h-13ZM64 48h13v13h-13ZM0 80h13v13h-13ZM96 0h13v13h-13ZM128 80h13v13h-13ZM128 96h13v13h-13ZM208 0h13v13h-13ZM192 16h13v13h-13ZM240 96h13v13h-13ZM288 0h13v13h-13ZM320 0h13v13h-13ZM288 48h13v13h-13ZM336 80h13v13h-13ZM352 96h13v13h-13ZM400 0h13v13h-13ZM432 0h13v13h-13ZM448 16h13v13h-13ZM384 32h13v13h-13ZM384 48h13v13h-13ZM400 48h13v13h-13ZM448 80h13v13h-13ZM544 0h13v13h-13ZM544 32h13v13h-13ZM528 96h13v13h-13ZM640 16h13v13h-13ZM608 32h13v13h-13ZM608 48h13v13h-13ZM576 80h13v13h-13ZM576 96h13v13h-13ZM640 96h13v13h-13Z"/>
+<path opacity="0.54" d="M32 32h13v13h-13ZM0 64h13v13h-13ZM64 64h13v13h-13ZM144 0h13v13h-13ZM128 64h13v13h-13ZM144 96h13v13h-13ZM256 16h13v13h-13ZM256 48h13v13h-13ZM192 64h13v13h-13ZM256 64h13v13h-13ZM256 80h13v13h-13ZM288 64h13v13h-13ZM320 64h13v13h-13ZM384 64h13v13h-13ZM448 64h13v13h-13ZM480 0h13v13h-13ZM480 16h13v13h-13ZM480 32h13v13h-13ZM480 48h13v13h-13ZM480 64h13v13h-13ZM544 64h13v13h-13ZM480 80h13v13h-13ZM592 16h13v13h-13ZM576 64h13v13h-13ZM640 64h13v13h-13Z"/>
+    <path opacity=".48" d="M704 48h13v13h-13ZM720 48h13v13h-13ZM688 48h13v13h-13ZM704 32h13v13h-13ZM704 64h13v13h-13Z"/>
+  </g>
+</defs>
+<text x="1" y="24" class="name">Yan Negrão<tspan fill="var(--dim)" font-weight="400"> / @Nigraum</tspan></text>
+<g id="wide">
+  <text x="1" y="47">infra → dev</text>
+  <text x="49%" y="77" class="bio">
+    <tspan x="49%">Trabalho com infraestrutura e estou</tspan>
+    <tspan x="49%" dy="23">migrando para desenvolvimento.</tspan>
+    <tspan x="49%" dy="23">Estou estudando C para a Piscine da 42.</tspan>
+  </text>
+</g>
+<g id="mobile">
+  <text x="1" y="72" class="bio">
+    <tspan x="1">Trabalho com infraestrutura e estou</tspan>
+    <tspan x="1" dy="21">migrando para desenvolvimento.</tspan>
+    <tspan x="1" dy="21">Estou estudando C para a Piscine da 42.</tspan>
+  </text>
+</g>
+<g class="grid">
+  <g id="track">
+    <rect width="3200" height="112" fill="url(#tiles)"/>
+    <use xlink:href="#word"/><use xlink:href="#word" x="768"/><use xlink:href="#word" x="1536"/><use xlink:href="#word" x="2304"/>
+  </g>
+</g>
+<text x="1" y="276" class="date">42 São Paulo · Piscine</text>
+<text x="99.8%" y="276" class="date" text-anchor="end" style="fill:currentColor">11.01.2027</text>
+</svg>
